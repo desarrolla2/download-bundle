@@ -1,5 +1,8 @@
 # Download Bundle
 
+> [!NOTE]
+> This project is archived: it is no longer maintained and stays here for reference. The maintained fork is [strongholdam/download-bundle](https://github.com/strongholdam/download-bundle).
+
 This bundle allows you to download a database and folders associated with the project from remote host to local machine. 
 It is the easiest and easiest way to have the same production data in your development environment.
 
